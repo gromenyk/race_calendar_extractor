@@ -1,2 +1,4 @@
-# race_calendar_extractor
-Tool to semi-automate extraction of race information from websites
+# Race Calendar Extractor
+This small project aims to automate the extraction of information from race websites (mostly focused in adventure races, at least in the beginning), and is linked to the Cramp Controller project where a calendar page has been built, which would be very annoying to populate by completely manual operation. 
+
+This project leverages LLMs API (OpenAI) to extract the information by providing the URLs of the websites from which one could want to obtain data such as race name, distance, disciplines, time limit, location, etc.. This will be appended to a JSON file, which will be afterwards displayed in a simple UI for review and correction, with the possibility to modify the data on the JSON file or to export it, so it can be easily used to populate the calendar database of CrampController.
